@@ -1,5 +1,4 @@
-# Expense_Tracker
-# 💰 Expense Tracker
+# Expense Tracker
 
 A simple, modern expense tracking application built with Spring Boot and PostgreSQL.
 
@@ -8,16 +7,16 @@ A simple, modern expense tracking application built with Spring Boot and Postgre
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15+-blue)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
-## ✨ Features
+## Features
 
-- ➕ **Add Expenses** - Track your spending with date, category, amount, and description
-- 📋 **View Expenses** - See all your expenses in a beautiful, responsive table
-- 📊 **Statistics** - Get insights with total spending and category breakdowns
-- 🗑️ **Delete Expenses** - Remove expenses you no longer need
-- 🎨 **Modern UI** - Clean, responsive design with Thymeleaf templates
-- 🔌 **REST API** - Full REST API for programmatic access
+- **Add Expenses** - Track your spending with date, category, amount, and description
+- **View Expenses** - See all your expenses in a beautiful, responsive table
+- **Statistics** - Get insights with total spending and category breakdowns
+- **Delete Expenses** - Remove expenses you no longer need
+- **Modern UI** - Clean, responsive design with Thymeleaf templates
+- **REST API** - Full REST API for programmatic access
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -107,7 +106,7 @@ Response:
 }
 ```
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 expense-tracker/
@@ -131,7 +130,7 @@ expense-tracker/
 └── README.md
 ```
 
-## ⚙️ Configuration
+## Configuration
 
 | Variable | Description | Default |
 |----------|-------------|---------|
@@ -140,7 +139,7 @@ expense-tracker/
 | `DATABASE_PASSWORD` | Database password | `postgres` |
 | `PORT` | Server port | `8080` |
 
-## 🧪 Testing
+## Testing
 
 ```bash
 mvn test
@@ -148,7 +147,7 @@ mvn test
 
 Tests use H2 in-memory database automatically.
 
-## 📦 Build for Production
+## Build for Production
 
 ```bash
 mvn clean package -DskipTests
@@ -163,10 +162,3 @@ java -jar target/expense-optimization-agent-1.0.0.jar
 - **Build**: Maven
 - **Testing**: JUnit 5, Spring Boot Test
 
-## 📄 License
-
-MIT License
-
----
-
-Made with ❤️ using Spring Boot
