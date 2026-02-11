@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: expense-tracker
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/expensedb}
+    username: ${DATABASE_USERNAME:postgres}
+    password: ${DATABASE_PASSWORD:postgres}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    open-in-view: false
+
+server:
+  port: ${PORT:8080}
+
+logging:
+  level:
+    root: INFO
+    "[com.expenseagent]": DEBUG
